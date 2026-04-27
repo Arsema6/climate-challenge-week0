@@ -1,0 +1,20 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data artifacts
+data/
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tooling and OS files
+.vscode/.history/
+.DS_Store
+Thumbs.db
