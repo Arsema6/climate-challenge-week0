@@ -43,3 +43,6 @@ GitHub Actions workflow: `.github/workflows/ci.yml`
   - setup Python
   - print Python version
   - `pip install -r requirements.txt`
+
+## Quick Check
+- Run python --version and pip install -r requirements.txt to verify setup.
